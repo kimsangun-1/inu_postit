@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FAF8F5;
+  --foreground: #1C1917;
+  --inu-navy: #0B2545;
+  --inu-navy-light: #133C6D;
+  --inu-accent: #1D4ED8;
+  --postit-yellow: #FFF3B0;
+  --postit-pink: #FFD6E0;
+  --postit-mint: #D4F5E9;
+  --postit-sky: #D6ECFF;
+  --postit-lavender: #E9DDFF;
+  --postit-peach: #FFE4CC;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-inu-navy: var(--inu-navy);
+  --color-inu-navy-light: var(--inu-navy-light);
+  --color-inu-accent: var(--inu-accent);
+  --color-postit-yellow: var(--postit-yellow);
+  --color-postit-pink: var(--postit-pink);
+  --color-postit-mint: var(--postit-mint);
+  --color-postit-sky: var(--postit-sky);
+  --color-postit-lavender: var(--postit-lavender);
+  --color-postit-peach: var(--postit-peach);
+  --font-sans: var(--font-noto-sans-kr), -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: #061A33;
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* 포스트잇 그림자 및 종이 질감 유틸리티 */
+.postit-shadow {
+  box-shadow:
+    0 4px 12px -2px rgba(11, 37, 69, 0.12),
+    0 2px 4px -1px rgba(11, 37, 69, 0.06);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
